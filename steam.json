@@ -7,28 +7,22 @@
   "recentGames": [
     {
       "name": "It Takes Two",
-      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/6b15f6d81c4fc52056f4928b363b7fac591a945b.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1426210/6b15f6d81c4fc52056f4928b363b7fac591a945b.jpg",
       "hours": "9.4",
       "link": "https://steamcommunity.com/app/1426210"
     },
     {
       "name": "OBS Studio",
-      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1905180/b030cbb319718e6e06ce707ae564e0dd6e560735.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1905180/b030cbb319718e6e06ce707ae564e0dd6e560735.jpg",
       "hours": "107",
       "link": "https://steamcommunity.com/app/1905180"
     },
     {
       "name": "Mayday Airways Demo",
-      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5480890/5489d0b2cec8b715823667370e1fa48bdb1eda5d.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5480890/5489d0b2cec8b715823667370e1fa48bdb1eda5d.jpg",
       "hours": "7.1",
       "link": "https://steamcommunity.com/app/5480890"
-    },
-    {
-      "name": "Euro Truck Simulator 2",
-      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
-      "hours": "39",
-      "link": "https://steamcommunity.com/app/227300"
     }
   ],
-  "lastUpdate": "2026-12-11T03:57:23Z"
+  "lastUpdate": "2026-12-11T20:20:29Z"
 }
