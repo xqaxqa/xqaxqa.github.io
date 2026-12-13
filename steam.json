@@ -6,16 +6,16 @@
   "gameHeader": "",
   "recentGames": [
     {
+      "name": "AI Mogul",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5584050/e112913d560000b759a8a43010c7dd9e4c1e4f8d.jpg",
+      "hours": "10.4",
+      "link": "https://steamcommunity.com/app/5584050"
+    },
+    {
       "name": "It Takes Two",
       "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/6b15f6d81c4fc52056f4928b363b7fac591a945b.jpg",
       "hours": "10.5",
       "link": "https://steamcommunity.com/app/1426210"
-    },
-    {
-      "name": "AI Mogul",
-      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5584050/e112913d560000b759a8a43010c7dd9e4c1e4f8d.jpg",
-      "hours": "2.0",
-      "link": "https://steamcommunity.com/app/5584050"
     },
     {
       "name": "OBS Studio",
@@ -36,5 +36,5 @@
       "link": "https://steamcommunity.com/app/3240220"
     }
   ],
-  "lastUpdate": "2026-12-13T02:17:21Z"
+  "lastUpdate": "2026-12-13T16:16:10Z"
 }
