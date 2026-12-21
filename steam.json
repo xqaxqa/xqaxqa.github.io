@@ -18,16 +18,16 @@
       "link": "https://steamcommunity.com/app/4252340"
     },
     {
-      "name": "OBS Studio",
-      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1905180/b030cbb319718e6e06ce707ae564e0dd6e560735.jpg",
-      "hours": "107",
-      "link": "https://steamcommunity.com/app/1905180"
-    },
-    {
       "name": "It Takes Two",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1426210/6b15f6d81c4fc52056f4928b363b7fac591a945b.jpg",
       "hours": "10.5",
       "link": "https://steamcommunity.com/app/1426210"
+    },
+    {
+      "name": "OBS Studio",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1905180/b030cbb319718e6e06ce707ae564e0dd6e560735.jpg",
+      "hours": "107",
+      "link": "https://steamcommunity.com/app/1905180"
     },
     {
       "name": "Counter-Strike 2",
@@ -42,5 +42,5 @@
       "link": "https://steamcommunity.com/app/3240220"
     }
   ],
-  "lastUpdate": "2026-12-20T23:58:59Z"
+  "lastUpdate": "2026-12-21T03:54:25Z"
 }
