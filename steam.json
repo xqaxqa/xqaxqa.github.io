@@ -14,7 +14,7 @@
     {
       "name": "CPM 2",
       "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4252340/2f35bd015cdcafd735ee3b64fa2515cccf624e37.jpg",
-      "hours": "4.4",
+      "hours": "4.6",
       "link": "https://steamcommunity.com/app/4252340"
     },
     {
@@ -36,11 +36,11 @@
       "link": "https://steamcommunity.com/app/730"
     },
     {
-      "name": "Grand Theft Auto V Enhanced",
-      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg",
-      "hours": "196",
-      "link": "https://steamcommunity.com/app/3240220"
+      "name": "ALL PASSENGERS BUCKLE UP Demo",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5734740/d6023083da84d6d087427ec39c496aca8611d1d3.jpg",
+      "hours": "0.2",
+      "link": "https://steamcommunity.com/app/5734740"
     }
   ],
-  "lastUpdate": "2026-12-23T07:51:19Z"
+  "lastUpdate": "2026-12-23T15:16:29Z"
 }
