@@ -7,34 +7,40 @@
   "recentGames": [
     {
       "name": "AI Mogul",
-      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5584050/e112913d560000b759a8a43010c7dd9e4c1e4f8d.jpg",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5584050/e112913d560000b759a8a43010c7dd9e4c1e4f8d.jpg",
       "hours": "17.9",
       "link": "https://steamcommunity.com/app/5584050"
     },
     {
       "name": "CPM 2",
-      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4252340/2f35bd015cdcafd735ee3b64fa2515cccf624e37.jpg",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4252340/2f35bd015cdcafd735ee3b64fa2515cccf624e37.jpg",
       "hours": "4.6",
       "link": "https://steamcommunity.com/app/4252340"
     },
     {
       "name": "Grand Theft Auto V Enhanced",
-      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg",
       "hours": "199",
       "link": "https://steamcommunity.com/app/3240220"
     },
     {
+      "name": "Rigor Movers Demo",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5811060/1f10cd4351738bc2e8240fc42e4f1c00fbb86492.jpg",
+      "hours": "0.6",
+      "link": "https://steamcommunity.com/app/5811060"
+    },
+    {
       "name": "Counter-Strike 2",
-      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
       "hours": "183",
       "link": "https://steamcommunity.com/app/730"
     },
     {
-      "name": "ALL PASSENGERS BUCKLE UP Demo",
-      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5734740/d6023083da84d6d087427ec39c496aca8611d1d3.jpg",
+      "name": "Cartastrophe Demo",
+      "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5697910/d7d6e47961de2fa2bce5802097faa5dd1f49fa13.jpg",
       "hours": "0.2",
-      "link": "https://steamcommunity.com/app/5734740"
+      "link": "https://steamcommunity.com/app/5697910"
     }
   ],
-  "lastUpdate": "2026-12-29T16:39:04Z"
+  "lastUpdate": "2026-12-29T22:23:31Z"
 }
