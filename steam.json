@@ -6,16 +6,16 @@
   "gameHeader": "",
   "recentGames": [
     {
-      "name": "AI Mogul",
-      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5584050/e112913d560000b759a8a43010c7dd9e4c1e4f8d.jpg",
-      "hours": "17.9",
-      "link": "https://steamcommunity.com/app/5584050"
-    },
-    {
       "name": "CPM 2",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4252340/2f35bd015cdcafd735ee3b64fa2515cccf624e37.jpg",
       "hours": "4.6",
       "link": "https://steamcommunity.com/app/4252340"
+    },
+    {
+      "name": "AI Mogul",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5584050/e112913d560000b759a8a43010c7dd9e4c1e4f8d.jpg",
+      "hours": "17.9",
+      "link": "https://steamcommunity.com/app/5584050"
     },
     {
       "name": "Grand Theft Auto V Enhanced",
@@ -42,5 +42,5 @@
       "link": "https://steamcommunity.com/app/5697910"
     }
   ],
-  "lastUpdate": "2026-12-31T03:11:49Z"
+  "lastUpdate": "2026-12-31T10:41:44Z"
 }
