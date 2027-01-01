@@ -1,5 +1,5 @@
 {
-  "status": "in-game",
+  "status": "offline",
   "gameName": "",
   "gameIcon": "",
   "gameLogo": "",
@@ -42,5 +42,5 @@
       "link": "https://steamcommunity.com/app/730"
     }
   ],
-  "lastUpdate": "2026-12-31T23:29:07Z"
+  "lastUpdate": "2027-01-01T03:54:36Z"
 }
